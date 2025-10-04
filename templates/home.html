@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12 text-center">
+        <h1 class="display-4 mb-4">Welcome to Job Portal</h1>
+        <p class="lead">Find your dream job or post new job opportunities.</p>
+        <div class="mt-5">
+            <a href="{{ url_for('jobs') }}" class="btn btn-primary btn-lg mx-2">View Jobs</a>
+            <a href="{{ url_for('create_jobs') }}" class="btn btn-success btn-lg mx-2">Post a Job</a>
+        </div>
+    </div>
+</div>
+{% endblock %}
